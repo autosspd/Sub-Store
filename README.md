@@ -4,7 +4,7 @@ A ready-to-deploy [Sub-Store](https://github.com/sub-store-org/Sub-Store) backen
 bundled with its frontend. Everything is prebuilt — no compile step, no
 `node_modules`, one file and a static directory.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/B6mO5l)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/G1XujX)
 
 ## What is in here
 
